@@ -12,6 +12,8 @@ workflows:
         RAM: "12gb"
         CORE_REF: "24d4779e28a6536f18d42bdcb1ea5ce8f5a09009"
         UEFI_REF: "5ab39e04dc2a06476681588376efde1631f2bb33"
+        UNIXNU_LAB_PASSWORD: "password"
+        UNIXNU_UNIQUE_CHIP_ID: "00000001"
     scripts:
       - name: Build images and root storage
         script: |
